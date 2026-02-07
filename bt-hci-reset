@@ -1,0 +1,6 @@
+#!/bin/sh
+case "$1" in
+  post)
+    /usr/bin/hciconfig hci0 reset
+    ;;
+esac
